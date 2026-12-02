@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../.schema/locale-experience.json
+_meta: { status: draft } # needs native-speaker review
+bamdad:
+  company: دانش و فناوری بامداد
+  role: 'TODO: role title'
+  summary: 'TODO: one-sentence summary'
+  achievements: ['TODO: responsibility or achievement']
+golrang:
+  company: گلپخش اول / گروه صنعتی گلرنگ
+  role: 'TODO: role title'
+  summary: 'TODO: one-sentence summary'
+  achievements: ['TODO: responsibility or achievement']
+nami-gasht:
+  company: نامی گشت ایرانیان
+  role: 'TODO: role title'
+  summary: 'TODO: one-sentence summary'
+  achievements: ['TODO: responsibility or achievement']
+rashin-teb:
+  company: راشین طب سلامت
+  role: 'TODO: role title'
+  summary: 'TODO: one-sentence summary'
+  achievements: ['TODO: responsibility or achievement']

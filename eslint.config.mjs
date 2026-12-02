@@ -32,6 +32,21 @@ const noAudio = [
   },
 ];
 
+// RTL guard (docs/conventions/rtl.md): physical Tailwind utilities are banned in src/.
+const physicalUtility = String.raw`(^|[\s:])-?(ml|mr|pl|pr|left|right)-|(^|[\s:])text-(left|right)(\s|$)`;
+const noPhysicalClasses = [
+  {
+    selector: `Literal[value=/${physicalUtility}/]`,
+    message:
+      'Use logical utilities (ms-/me-/ps-/pe-/start-/end-/text-start/text-end), not ml/mr/pl/pr/left/right.',
+  },
+  {
+    selector: `TemplateElement[value.raw=/${physicalUtility}/]`,
+    message:
+      'Use logical utilities (ms-/me-/ps-/pe-/start-/end-/text-start/text-end), not ml/mr/pl/pr/left/right.',
+  },
+];
+
 const eslintConfig = [
   ...nextVitals,
   ...nextTs,
@@ -42,11 +57,16 @@ const eslintConfig = [
       'playwright-report/**',
       'test-results/**',
       'next-env.d.ts',
+      // Copied third-party runtime data (scripts/assets/copy-decoders.ts), not our source.
+      'public/draco/**',
+      'public/basis/**',
+      'public/detect-gpu/**',
+      '.lighthouseci/**',
     ],
   },
   {
     files: ['src/**/*.{ts,tsx}'],
-    rules: { 'no-restricted-syntax': ['error', ...noAudio] },
+    rules: { 'no-restricted-syntax': ['error', ...noAudio, ...noPhysicalClasses] },
   },
   {
     files: ['src/components/**/*.{ts,tsx}', 'src/scene/**/*.{ts,tsx}', '**/*.client.tsx'],

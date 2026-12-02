@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../.schema/locale-media.json
+# Alt text for every image id in shared/media.yaml.
+portrait:
+  alt: 'TODO: portrait alt text'
+og-image:
+  alt: 'TODO: share image alt text'
+bootcamp-photo:
+  alt: 'TODO: bootcamp photo alt text'
+human-1:
+  alt: 'TODO: photo alt text'
+human-2:
+  alt: 'TODO: photo alt text'
+human-3:
+  alt: 'TODO: photo alt text'
+logo-bamdad:
+  alt: Danesh va Fanavari Bamdad logo
+logo-golrang:
+  alt: Golpakhsh Aval / Golrang Industrial Group logo
+logo-nami-gasht:
+  alt: Nami Gasht Iranian logo
+logo-rashin-teb:
+  alt: Rashin Teb Salamat logo
+legal-office-1:
+  alt: 'TODO: describe screenshot 1 of Legal Office Management System'
+legal-office-2:
+  alt: 'TODO: describe screenshot 2 of Legal Office Management System'
+idicorp-1:
+  alt: 'TODO: describe screenshot 1 of IDICorp'
+idicorp-2:
+  alt: 'TODO: describe screenshot 2 of IDICorp'
+peygirino-1:
+  alt: 'TODO: describe screenshot 1 of Peygirino Client Dashboard'
+peygirino-2:
+  alt: 'TODO: describe screenshot 2 of Peygirino Client Dashboard'
+rooz-todo-1:
+  alt: 'TODO: describe screenshot 1 of Rooz Persian ToDo'
+rooz-todo-2:
+  alt: 'TODO: describe screenshot 2 of Rooz Persian ToDo'
+sticky-note-1:
+  alt: 'TODO: describe screenshot 1 of Advanced Sticky Note'
+sticky-note-2:
+  alt: 'TODO: describe screenshot 2 of Advanced Sticky Note'

@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../.schema/locale-ui.json
+_meta: { status: draft } # needs native-speaker review
+orbit:
+  listLabel: شرکت‌ها
+  announce: '{role} در {company}'
+  achievements: مسئولیت‌ها و دستاوردها
+nav:
+  label: ناوبری اصلی
+  chapters: فصل‌ها
+  openMenu: باز کردن منو
+  closeMenu: بستن منو
+theme:
+  label: پوسته
+  dark: تیره
+  light: روشن
+  switchToDark: تغییر به پوستهٔ تیره
+  switchToLight: تغییر به پوستهٔ روشن
+locale:
+  label: زبان
+  en: English
+  fa: فارسی
+  switchTo: English
+a11y:
+  skipToContent: پرش به محتوای اصلی
+  canvasDescription: صحنهٔ سه‌بعدی متحرک و تزئینی. همهٔ محتوا به صورت متن نیز در همین صفحه در دسترس است.
+  closeDialog: بستن پنجره
+  chapterProgress: فصل {current} از {total}
+common:
+  present: اکنون
+  viewProject: مشاهدهٔ پروژه
+  liveDemo: دمو زنده
+  repository: مخزن کد
+  close: بستن
+  next: بعدی
+  previous: قبلی
+  role: نقش
+  techStack: فناوری‌ها
+  problem: مسئله
+  solution: راه‌حل
+  architecture: معماری
+contact:
+  links:
+    heading: تماس مستقیم
+    external: (در تب جدید باز می‌شود)
+  form:
+    legend: ارسال پیام
+    charCount: '{count, number} / {max, number}'
+    summary: لطفاً فیلدهای مشخص‌شده را اصلاح کنید و دوباره تلاش کنید.
+    errorTitle: پیام شما ارسال نشد
+    retry: تلاش دوباره
+    successTitle: پیام ارسال شد
+    sendAnother: ارسال پیام دیگر
+    notConfigured: فرم تماس در حال حاضر در دسترس نیست. لطفاً از پیوند ایمیل استفاده کنید.
+    validation: برخی اطلاعات پذیرفته نشد. لطفاً فیلدها را بررسی کنید و دوباره تلاش کنید.
+  footer:
+    copyright: '© {year} {name}'
+    backToTop: بازگشت به بالا
+layers:
+  listLabel: لایه‌های مهندسی
+  counter: '{current} / {total}'
+  mapLabel: پیمایش لایه‌ها
+  goTo: 'رفتن به لایه {n}: {title}'
+  skills: مهارت‌ها و ابزارها
+projects:
+  listLabel: پروژه‌ها
+  gallery: تصاویر
+  prevScreenshot: تصویر قبلی
+  nextScreenshot: تصویر بعدی
+  screenshotCount: 'تصویر {current} از {total}'
+  prevProject: پروژهٔ قبلی
+  nextProject: پروژهٔ بعدی
+  opensInNewTab: (در تب جدید باز می‌شود)
+  year: سال

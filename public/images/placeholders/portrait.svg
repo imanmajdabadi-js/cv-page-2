@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="2000" viewBox="0 0 1500 2000" role="img" aria-label="PORTRAIT">
+  <rect width="1500" height="2000" fill="#1b1f2a"/>
+  <path d="M0 0L1500 2000M1500 0L0 2000" stroke="#39425a" stroke-width="10"/>
+  <rect x="125" y="125" width="1250" height="1750" fill="none" stroke="#5b6890" stroke-width="10" stroke-dasharray="62 41"/>
+  <text x="750" y="1000" fill="#dfe5f7" font-family="system-ui, sans-serif" font-size="125" font-weight="600" text-anchor="middle">PORTRAIT</text>
+  <text x="750" y="1175" fill="#8f9bc0" font-family="system-ui, sans-serif" font-size="75" text-anchor="middle">1500 x 2000 placeholder</text>
+</svg>

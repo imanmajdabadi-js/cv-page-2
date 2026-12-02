@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../.schema/locale-ui.json
+orbit:
+  listLabel: Companies
+  announce: '{role} at {company}'
+  achievements: Responsibilities and achievements
+nav:
+  label: Main navigation
+  chapters: Chapters
+  openMenu: Open menu
+  closeMenu: Close menu
+theme:
+  label: Theme
+  dark: Dark
+  light: Light
+  switchToDark: Switch to dark theme
+  switchToLight: Switch to light theme
+locale:
+  label: Language
+  en: English
+  fa: فارسی
+  switchTo: فارسی
+a11y:
+  skipToContent: Skip to main content
+  canvasDescription: Decorative animated 3D scene. All content is also available as text on this page.
+  closeDialog: Close dialog
+  chapterProgress: Chapter {current} of {total}
+common:
+  present: Present
+  viewProject: View project
+  liveDemo: Live demo
+  repository: Repository
+  close: Close
+  next: Next
+  previous: Previous
+  role: Role
+  techStack: Tech stack
+  problem: Problem
+  solution: Solution
+  architecture: Architecture
+contact:
+  links:
+    heading: Reach me directly
+    external: (opens in a new tab)
+  form:
+    legend: Send a message
+    charCount: '{count, number} / {max, number}'
+    summary: Please fix the highlighted fields and try again.
+    errorTitle: Your message was not sent
+    retry: Try again
+    successTitle: Message sent
+    sendAnother: Send another message
+    notConfigured: The contact form is not available right now. Please use the email link instead.
+    validation: Some details were not accepted. Please check the fields and try again.
+  footer:
+    copyright: '© {year} {name}'
+    backToTop: Back to top
+layers:
+  listLabel: Engineering layers
+  counter: '{current} / {total}'
+  mapLabel: Layer navigation
+  goTo: 'Go to layer {n}: {title}'
+  skills: Skills and tools
+projects:
+  listLabel: Projects
+  gallery: Screenshots
+  prevScreenshot: Previous screenshot
+  nextScreenshot: Next screenshot
+  screenshotCount: 'Screenshot {current} of {total}'
+  prevProject: Previous project
+  nextProject: Next project
+  opensInNewTab: (opens in new tab)
+  year: Year

@@ -1,0 +1,46 @@
+name: Production smoke test
+
+# Runs after Vercel (Git integration) reports a successful deployment, or on demand.
+on:
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: Base URL to test (no trailing slash)
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    if: github.event_name == 'workflow_dispatch' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      BASE_URL: ${{ github.event.inputs.url || github.event.deployment_status.target_url }}
+      SMOKE_TEST_SECRET: ${{ secrets.SMOKE_TEST_SECRET }}
+    steps:
+      - name: Pages, sitemap, robots, security headers
+        run: |
+          set -euo pipefail
+          for path in /en /fa /sitemap.xml /robots.txt; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' --retry 5 --retry-delay 5 --retry-all-errors "$BASE_URL$path")
+            echo "$path -> $code"
+            [ "$code" = "200" ]
+          done
+          headers=$(curl -sI "$BASE_URL/en")
+          for h in content-security-policy strict-transport-security x-content-type-options referrer-policy permissions-policy; do
+            echo "$headers" | grep -qi "^$h:" || { echo "missing header $h"; exit 1; }
+          done
+      - name: Contact API smoke mode (validates, does not send)
+        run: |
+          set -euo pipefail
+          [ -n "$SMOKE_TEST_SECRET" ] || { echo "SMOKE_TEST_SECRET secret is not configured"; exit 1; }
+          body=$(curl -s -w '\n%{http_code}' -X POST "$BASE_URL/api/contact" \
+            -H 'content-type: application/json' \
+            -H "x-smoke-test: $SMOKE_TEST_SECRET" \
+            --data '{"name":"Smoke Test","email":"smoke@example.com","message":"Post-deploy smoke test message.","locale":"en"}')
+          echo "$body"
+          echo "$body" | tail -n1 | grep -q '^200$'
+          echo "$body" | head -n1 | grep -q '"smoke":true'

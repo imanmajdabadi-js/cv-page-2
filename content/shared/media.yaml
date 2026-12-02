@@ -1,0 +1,122 @@
+# yaml-language-server: $schema=../.schema/shared-media.json
+# Every entry points at a placeholder in /images/placeholders. `todo` names the real file to supply.
+- id: portrait
+  src: /images/placeholders/portrait.svg
+  width: 1500
+  height: 2000
+  kind: photo
+  todo: 'TODO: supply portrait.avif (transparent background, >= 2000px tall)'
+- id: og-image
+  src: /images/placeholders/og-image.svg
+  width: 1200
+  height: 630
+  kind: og
+  todo: 'TODO: supply og-image.png (1200x630)'
+- id: bootcamp-photo
+  src: /images/placeholders/bootcamp-photo.svg
+  width: 1600
+  height: 1067
+  kind: photo
+  todo: 'TODO: supply bootcamp.avif (>= 1600px, optional)'
+- id: human-1
+  src: /images/placeholders/human-1.svg
+  width: 2400
+  height: 1600
+  kind: photo
+  todo: 'TODO: supply human-1.avif (>= 2400px long edge)'
+- id: human-2
+  src: /images/placeholders/human-2.svg
+  width: 1600
+  height: 2400
+  kind: photo
+  todo: 'TODO: supply human-2.avif (>= 2400px long edge)'
+- id: human-3
+  src: /images/placeholders/human-3.svg
+  width: 2400
+  height: 1600
+  kind: photo
+  todo: 'TODO: supply human-3.avif (>= 2400px long edge)'
+- id: logo-bamdad
+  src: /images/placeholders/logo-bamdad.svg
+  width: 512
+  height: 512
+  kind: logo
+  todo: 'TODO: supply logo-bamdad.svg (SVG preferred, else transparent PNG >= 512px)'
+- id: logo-golrang
+  src: /images/placeholders/logo-golrang.svg
+  width: 512
+  height: 512
+  kind: logo
+  todo: 'TODO: supply logo-golrang.svg (SVG preferred, else transparent PNG >= 512px)'
+- id: logo-nami-gasht
+  src: /images/placeholders/logo-nami-gasht.svg
+  width: 512
+  height: 512
+  kind: logo
+  todo: 'TODO: supply logo-nami-gasht.svg (SVG preferred, else transparent PNG >= 512px)'
+- id: logo-rashin-teb
+  src: /images/placeholders/logo-rashin-teb.svg
+  width: 512
+  height: 512
+  kind: logo
+  todo: 'TODO: supply logo-rashin-teb.svg (SVG preferred, else transparent PNG >= 512px)'
+- id: legal-office-1
+  src: /images/placeholders/legal-office-1.svg
+  width: 1920
+  height: 1200
+  kind: screenshot
+  todo: 'TODO: supply legal-office-1.avif (16:10, >= 1920px wide)'
+- id: legal-office-2
+  src: /images/placeholders/legal-office-2.svg
+  width: 1920
+  height: 1200
+  kind: screenshot
+  todo: 'TODO: supply legal-office-2.avif (16:10, >= 1920px wide)'
+- id: idicorp-1
+  src: /images/placeholders/idicorp-1.svg
+  width: 1920
+  height: 1200
+  kind: screenshot
+  todo: 'TODO: supply idicorp-1.avif (16:10, >= 1920px wide)'
+- id: idicorp-2
+  src: /images/placeholders/idicorp-2.svg
+  width: 1920
+  height: 1200
+  kind: screenshot
+  todo: 'TODO: supply idicorp-2.avif (16:10, >= 1920px wide)'
+- id: peygirino-1
+  src: /images/placeholders/peygirino-1.svg
+  width: 1920
+  height: 1200
+  kind: screenshot
+  todo: 'TODO: supply peygirino-1.avif (16:10, >= 1920px wide)'
+- id: peygirino-2
+  src: /images/placeholders/peygirino-2.svg
+  width: 1920
+  height: 1200
+  kind: screenshot
+  todo: 'TODO: supply peygirino-2.avif (16:10, >= 1920px wide)'
+- id: rooz-todo-1
+  src: /images/placeholders/rooz-todo-1.svg
+  width: 1920
+  height: 1200
+  kind: screenshot
+  todo: 'TODO: supply rooz-todo-1.avif (16:10, >= 1920px wide)'
+- id: rooz-todo-2
+  src: /images/placeholders/rooz-todo-2.svg
+  width: 1920
+  height: 1200
+  kind: screenshot
+  todo: 'TODO: supply rooz-todo-2.avif (16:10, >= 1920px wide)'
+- id: sticky-note-1
+  src: /images/placeholders/sticky-note-1.svg
+  width: 1920
+  height: 1200
+  kind: screenshot
+  todo: 'TODO: supply sticky-note-1.avif (16:10, >= 1920px wide)'
+- id: sticky-note-2
+  src: /images/placeholders/sticky-note-2.svg
+  width: 1920
+  height: 1200
+  kind: screenshot
+  todo: 'TODO: supply sticky-note-2.avif (16:10, >= 1920px wide)'

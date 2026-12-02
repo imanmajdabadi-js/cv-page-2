@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1067" viewBox="0 0 1600 1067" role="img" aria-label="PHOTO: bootcamp-photo">
+  <rect width="1600" height="1067" fill="#1b1f2a"/>
+  <path d="M0 0L1600 1067M1600 0L0 1067" stroke="#39425a" stroke-width="7"/>
+  <rect x="88" y="88" width="1424" height="891" fill="none" stroke="#5b6890" stroke-width="7" stroke-dasharray="44 29"/>
+  <text x="800" y="533" fill="#dfe5f7" font-family="system-ui, sans-serif" font-size="88" font-weight="600" text-anchor="middle">PHOTO: bootcamp-photo</text>
+  <text x="800" y="656" fill="#8f9bc0" font-family="system-ui, sans-serif" font-size="52" text-anchor="middle">1600 x 1067 placeholder</text>
+</svg>

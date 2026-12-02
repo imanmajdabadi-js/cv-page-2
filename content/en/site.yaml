@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../.schema/locale-site.json
+name: Iman Majdabadi
+roles: [Frontend Developer, Creative Engineer]
+positioning: 'TODO: 1–2 sentence positioning statement'
+meta:
+  title: Iman Majdabadi — Frontend Developer / Creative Engineer
+  description: 'TODO: SEO meta description'
+chapterTitles:
+  entrance: Digital Entrance
+  hero: Hero Identity
+  transformation: First Transformation
+  law-to-logic: Law to Logic
+  bootcamp: Bootcamp Moment
+  orbit: Professional Orbit
+  projects: Project Universe
+  layers: Engineering Layers
+  human: Human Side
+  connection: Final Connection

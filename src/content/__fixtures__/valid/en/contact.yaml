@@ -1,0 +1,26 @@
+cta: Let's Build Something Meaningful.
+intro: 'TODO: short contact intro'
+form:
+  labels:
+    name: Name
+    email: Email
+    message: Message
+  placeholders:
+    name: Your name
+    email: you@example.com
+    message: Tell me about your project
+  submit: Send message
+  sending: Sending…
+  success: Thanks! Your message has been sent.
+  errors:
+    required: This field is required.
+    email: Please enter a valid email address.
+    tooShort: Please write a little more.
+    tooLong: That message is too long.
+    rateLimited: Too many messages. Please try again later.
+    server: Something went wrong on our side. Please try again.
+    network: Network error. Check your connection and try again.
+links:
+  email: Email
+  linkedin: LinkedIn
+  github: GitHub

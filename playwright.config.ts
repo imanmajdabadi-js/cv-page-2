@@ -19,6 +19,11 @@ export default defineConfig({
   ],
   webServer: {
     command: ci ? 'pnpm build && pnpm start' : 'pnpm dev',
+    // CI serves a production build with no Resend key: CONTACT_E2E_MOCK enables the contact API's
+    // mock mode (never honoured when VERCEL_ENV=production or when a key is set; see send.ts).
+    env: ci
+      ? { NEXT_PUBLIC_SITE_URL: 'http://localhost:3000', CONTACT_E2E_MOCK: '1', RESEND_API_KEY: '' }
+      : {},
     url: 'http://localhost:3000',
     reuseExistingServer: !ci,
     timeout: 180_000,

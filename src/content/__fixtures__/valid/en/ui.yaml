@@ -1,0 +1,35 @@
+nav:
+  label: Main navigation
+  chapters: Chapters
+  openMenu: Open menu
+  closeMenu: Close menu
+theme:
+  label: Theme
+  dark: Dark
+  light: Light
+  switchToDark: Switch to dark theme
+  switchToLight: Switch to light theme
+locale:
+  label: Language
+  en: English
+  fa: فارسی
+  switchTo: Switch language
+a11y:
+  skipToContent: Skip to main content
+  canvasDescription: Decorative animated 3D scene. All content is also available
+    as text on this page.
+  closeDialog: Close dialog
+  chapterProgress: Chapter {current} of {total}
+common:
+  present: Present
+  viewProject: View project
+  liveDemo: Live demo
+  repository: Repository
+  close: Close
+  next: Next
+  previous: Previous
+  role: Role
+  techStack: Tech stack
+  problem: Problem
+  solution: Solution
+  architecture: Architecture

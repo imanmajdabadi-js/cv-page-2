@@ -1,0 +1,61 @@
+/* Chapter 09 scrubbed styles. `--hp` is chapter progress 0..1 (default 1 = fully revealed). */
+.root {
+  --hp: 1;
+}
+
+/* Photo reveal: gentle clip-path wipe + scale 1.06 -> 1, driven by --r (0..1 per photo). */
+.photo {
+  --r: clamp(0, calc((var(--hp) - var(--s, 0)) / 0.22), 1);
+  clip-path: inset(0 calc((1 - var(--r)) * 100%) 0 0);
+  overflow: hidden;
+}
+:global([dir='rtl']) .photo {
+  clip-path: inset(0 0 0 calc((1 - var(--r)) * 100%));
+}
+.photoImg {
+  transform: scale(calc(1.06 - 0.06 * var(--r)));
+  transform-origin: center;
+}
+
+/* Parallax: at most 24px, driven by progress (never the pointer). */
+.drift {
+  transform: translateY(calc((0.5 - var(--hp)) * var(--k, 1) * 48px));
+}
+.accentShape {
+  transform: translateY(calc((0.5 - var(--hp)) * -32px));
+}
+
+/* Reduced motion, low tier, and small screens: no wipe, no parallax. Photos are simply present. */
+@media (prefers-reduced-motion: reduce), (max-width: 1023px) {
+  .photo {
+    clip-path: none;
+  }
+  .photoImg,
+  .drift,
+  .accentShape {
+    transform: none;
+  }
+}
+.root[data-motion='reduced'] .photo,
+.root[data-tier='low'] .photo {
+  clip-path: none;
+}
+.root[data-motion='reduced'] .photoImg,
+.root[data-motion='reduced'] .drift,
+.root[data-motion='reduced'] .accentShape,
+.root[data-tier='low'] .photoImg,
+.root[data-tier='low'] .drift,
+.root[data-tier='low'] .accentShape {
+  transform: none;
+}
+
+/* English-only editorial type: drop cap on the first paragraph. Persian joining breaks with drop caps. */
+:global([lang='en']) .dropCap::first-letter {
+  float: left;
+  font-family: var(--font-display);
+  font-size: 4.6em;
+  line-height: 0.82;
+  padding-inline-end: 0.12em;
+  padding-block-start: 0.06em;
+  color: var(--accent);
+}

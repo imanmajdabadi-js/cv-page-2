@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../.schema/locale-human.json
+_meta: { status: draft } # needs native-speaker review
+heading: 'TODO: heading'
+paragraphs: ['TODO: editorial copy (interests, values, what you are like to work with)']
+pullQuote: 'TODO: pull quote'

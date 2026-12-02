@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200" role="img" aria-label="SCREENSHOT: Peygirino 1">
+  <rect width="1920" height="1200" fill="#1b1f2a"/>
+  <path d="M0 0L1920 1200M1920 0L0 1200" stroke="#39425a" stroke-width="8"/>
+  <rect x="100" y="100" width="1720" height="1000" fill="none" stroke="#5b6890" stroke-width="8" stroke-dasharray="50 33"/>
+  <text x="960" y="600" fill="#dfe5f7" font-family="system-ui, sans-serif" font-size="100" font-weight="600" text-anchor="middle">SCREENSHOT: Peygirino 1</text>
+  <text x="960" y="740" fill="#8f9bc0" font-family="system-ui, sans-serif" font-size="60" text-anchor="middle">1920 x 1200 placeholder</text>
+</svg>

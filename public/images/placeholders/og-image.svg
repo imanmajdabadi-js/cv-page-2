@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="OG IMAGE">
+  <rect width="1200" height="630" fill="#1b1f2a"/>
+  <path d="M0 0L1200 630M1200 0L0 630" stroke="#39425a" stroke-width="4"/>
+  <rect x="52" y="52" width="1096" height="526" fill="none" stroke="#5b6890" stroke-width="4" stroke-dasharray="26 17"/>
+  <text x="600" y="315" fill="#dfe5f7" font-family="system-ui, sans-serif" font-size="52" font-weight="600" text-anchor="middle">OG IMAGE</text>
+  <text x="600" y="387" fill="#8f9bc0" font-family="system-ui, sans-serif" font-size="31" text-anchor="middle">1200 x 630 placeholder</text>
+</svg>

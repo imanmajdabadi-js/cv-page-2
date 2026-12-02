@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../.schema/shared-engineering.json
+- { id: ui, order: 1, skills: ['TODO: skills and tools'] }
+- { id: state, order: 2, skills: ['TODO: skills and tools'] }
+- { id: data, order: 3, skills: ['TODO: skills and tools'] }
+- { id: api, order: 4, skills: ['TODO: skills and tools'] }
+- { id: architecture, order: 5, skills: ['TODO: skills and tools'] }
+- { id: performance, order: 6, skills: ['TODO: skills and tools'] }
+- { id: accessibility, order: 7, skills: ['TODO: skills and tools'] }

@@ -5,3 +5,7 @@ pnpm-lock.yaml
 .next/
 playwright-report/
 test-results/
+public/draco/
+public/basis/
+public/detect-gpu/
+.lighthouseci/

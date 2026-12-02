@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "_meta": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": ["draft", "reviewed"]
+        }
+      }
+    },
+    "law": {
+      "type": "object",
+      "properties": {
+        "heading": {
+          "type": "string",
+          "minLength": 1
+        },
+        "body": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "fromLabel": {
+          "type": "string",
+          "minLength": 1
+        },
+        "toLabel": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": ["heading", "body", "fromLabel", "toLabel"],
+      "additionalProperties": false
+    },
+    "bootcamp": {
+      "type": "object",
+      "properties": {
+        "heading": {
+          "type": "string",
+          "minLength": 1
+        },
+        "body": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "badgeLabel": {
+          "type": "string",
+          "minLength": 1
+        },
+        "institution": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": ["heading", "body", "badgeLabel", "institution"],
+      "additionalProperties": false
+    }
+  },
+  "required": ["law", "bootcamp"],
+  "additionalProperties": false
+}

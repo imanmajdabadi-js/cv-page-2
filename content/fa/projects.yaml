@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../.schema/locale-projects.json
+_meta: { status: draft } # needs native-speaker review
+legal-office:
+  name: سامانه مدیریت دفتر حقوقی
+  tagline: 'TODO: one-line tagline'
+  problem: 'TODO: problem statement'
+  solution: 'TODO: solution'
+  role: 'TODO: your role'
+  architecture: ['TODO: architecture note']
+idicorp:
+  name: IDICorp
+  tagline: 'TODO: one-line tagline'
+  problem: 'TODO: problem statement'
+  solution: 'TODO: solution'
+  role: 'TODO: your role'
+  architecture: ['TODO: architecture note']
+peygirino:
+  name: داشبورد مشتری پیگیرینو
+  tagline: 'TODO: one-line tagline'
+  problem: 'TODO: problem statement'
+  solution: 'TODO: solution'
+  role: 'TODO: your role'
+  architecture: ['TODO: architecture note']
+rooz-todo:
+  name: 'روز: فهرست کارهای فارسی'
+  tagline: 'TODO: one-line tagline'
+  problem: 'TODO: problem statement'
+  solution: 'TODO: solution'
+  role: 'TODO: your role'
+  architecture: ['TODO: architecture note']
+sticky-note:
+  name: یادداشت چسبان پیشرفته
+  tagline: 'TODO: one-line tagline'
+  problem: 'TODO: problem statement'
+  solution: 'TODO: solution'
+  role: 'TODO: your role'
+  architecture: ['TODO: architecture note']

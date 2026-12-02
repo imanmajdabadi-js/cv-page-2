@@ -1,0 +1,20 @@
+- id: legal-office
+  order: 1
+  year: '2022'
+  tech:
+    - 'TODO: confirm stack'
+  screenshots:
+    - legal-office-1
+  demoUrl: https://example.com/demo
+  repoUrl: null
+  featured: true
+- id: idicorp
+  order: 2
+  year: 'TODO: year'
+  tech:
+    - 'TODO: confirm stack'
+  screenshots:
+    - idicorp-1
+  demoUrl: null
+  repoUrl: null
+  featured: true

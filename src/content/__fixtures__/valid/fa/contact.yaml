@@ -1,0 +1,28 @@
+_meta:
+  status: draft
+cta: بیایید چیزی معنادار بسازیم.
+intro: 'TODO: short contact intro'
+form:
+  labels:
+    name: نام
+    email: ایمیل
+    message: پیام
+  placeholders:
+    name: نام شما
+    email: you@example.com
+    message: دربارهٔ پروژه‌تان بنویسید
+  submit: ارسال پیام
+  sending: در حال ارسال…
+  success: ممنون! پیام شما ارسال شد.
+  errors:
+    required: این فیلد الزامی است.
+    email: لطفاً یک ایمیل معتبر وارد کنید.
+    tooShort: لطفاً کمی بیشتر بنویسید.
+    tooLong: پیام بیش از حد طولانی است.
+    rateLimited: پیام‌های بیش از حد. لطفاً بعداً دوباره تلاش کنید.
+    server: مشکلی پیش آمد. لطفاً دوباره تلاش کنید.
+    network: خطای شبکه. اتصال خود را بررسی کنید و دوباره تلاش کنید.
+links:
+  email: ایمیل
+  linkedin: لینکدین
+  github: گیت‌هاب

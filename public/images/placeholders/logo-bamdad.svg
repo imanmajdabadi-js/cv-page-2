@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="LOGO: Danesh va Fanavari Bamdad">
+  <rect width="512" height="512" fill="#1b1f2a"/>
+  <path d="M0 0L512 512M512 0L0 512" stroke="#39425a" stroke-width="3"/>
+  <rect x="42" y="42" width="428" height="428" fill="none" stroke="#5b6890" stroke-width="3" stroke-dasharray="21 14"/>
+  <text x="256" y="256" fill="#dfe5f7" font-family="system-ui, sans-serif" font-size="42" font-weight="600" text-anchor="middle">LOGO: Danesh va Fanavari Bamdad</text>
+  <text x="256" y="314" fill="#8f9bc0" font-family="system-ui, sans-serif" font-size="25" text-anchor="middle">512 x 512 placeholder</text>
+</svg>

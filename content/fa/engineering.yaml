@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../.schema/locale-engineering.json
+_meta: { status: draft } # needs native-speaker review
+intro: 'TODO: short intro to the seven engineering layers'
+layers:
+  ui: { title: رابط کاربری, description: 'TODO: description' }
+  state: { title: وضعیت, description: 'TODO: description' }
+  data: { title: داده, description: 'TODO: description' }
+  api: { title: API, description: 'TODO: description' }
+  architecture: { title: معماری, description: 'TODO: description' }
+  performance: { title: کارایی, description: 'TODO: description' }
+  accessibility: { title: دسترس‌پذیری, description: 'TODO: description' }

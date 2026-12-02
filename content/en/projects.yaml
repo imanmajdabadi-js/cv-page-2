@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../.schema/locale-projects.json
+legal-office:
+  name: Legal Office Management System
+  tagline: 'TODO: one-line tagline'
+  problem: 'TODO: problem statement'
+  solution: 'TODO: solution'
+  role: 'TODO: your role'
+  architecture: ['TODO: architecture note']
+idicorp:
+  name: IDICorp
+  tagline: 'TODO: one-line tagline'
+  problem: 'TODO: problem statement'
+  solution: 'TODO: solution'
+  role: 'TODO: your role'
+  architecture: ['TODO: architecture note']
+peygirino:
+  name: Peygirino Client Dashboard
+  tagline: 'TODO: one-line tagline'
+  problem: 'TODO: problem statement'
+  solution: 'TODO: solution'
+  role: 'TODO: your role'
+  architecture: ['TODO: architecture note']
+rooz-todo:
+  name: Rooz Persian ToDo
+  tagline: 'TODO: one-line tagline'
+  problem: 'TODO: problem statement'
+  solution: 'TODO: solution'
+  role: 'TODO: your role'
+  architecture: ['TODO: architecture note']
+sticky-note:
+  name: Advanced Sticky Note
+  tagline: 'TODO: one-line tagline'
+  problem: 'TODO: problem statement'
+  solution: 'TODO: solution'
+  role: 'TODO: your role'
+  architecture: ['TODO: architecture note']

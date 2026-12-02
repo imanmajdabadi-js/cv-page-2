@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../.schema/locale-hero.json
+_meta: { status: draft } # needs native-speaker review
+eyebrow: توسعه‌دهنده فرانت‌اند / مهندس خلاق
+headline: [ایمان, مجدآبادی]
+subline: 'TODO: hero subline'
+scrollHint: برای کاوش اسکرول کنید

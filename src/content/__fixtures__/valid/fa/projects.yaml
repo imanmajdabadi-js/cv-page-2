@@ -1,0 +1,18 @@
+_meta:
+  status: draft
+legal-office:
+  name: سامانه مدیریت دفتر حقوقی
+  tagline: 'TODO: one-line tagline'
+  problem: 'TODO: problem statement'
+  solution: 'TODO: solution'
+  role: 'TODO: your role'
+  architecture:
+    - 'TODO: architecture note'
+idicorp:
+  name: IDICorp
+  tagline: 'TODO: one-line tagline'
+  problem: 'TODO: problem statement'
+  solution: 'TODO: solution'
+  role: 'TODO: your role'
+  architecture:
+    - 'TODO: architecture note'

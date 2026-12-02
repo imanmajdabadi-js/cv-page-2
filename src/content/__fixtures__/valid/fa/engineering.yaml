@@ -1,0 +1,10 @@
+_meta:
+  status: draft
+intro: 'TODO: short intro to the seven engineering layers'
+layers:
+  ui:
+    title: رابط کاربری
+    description: 'TODO: description'
+  state:
+    title: وضعیت
+    description: 'TODO: description'

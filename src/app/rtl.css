@@ -1,0 +1,5 @@
+/* Persian joins letters; letter-spacing breaks it (docs/conventions/rtl.md). */
+[lang='fa'],
+[lang='fa'] * {
+  letter-spacing: 0 !important;
+}

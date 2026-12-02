@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../.schema/locale-media.json
+_meta: { status: draft } # needs native-speaker review
+portrait:
+  alt: 'TODO: alt text (Persian)'
+og-image:
+  alt: 'TODO: alt text (Persian)'
+bootcamp-photo:
+  alt: 'TODO: alt text (Persian)'
+human-1:
+  alt: 'TODO: alt text (Persian)'
+human-2:
+  alt: 'TODO: alt text (Persian)'
+human-3:
+  alt: 'TODO: alt text (Persian)'
+logo-bamdad:
+  alt: 'TODO: alt text (Persian)'
+logo-golrang:
+  alt: 'TODO: alt text (Persian)'
+logo-nami-gasht:
+  alt: 'TODO: alt text (Persian)'
+logo-rashin-teb:
+  alt: 'TODO: alt text (Persian)'
+legal-office-1:
+  alt: 'TODO: alt text (Persian)'
+legal-office-2:
+  alt: 'TODO: alt text (Persian)'
+idicorp-1:
+  alt: 'TODO: alt text (Persian)'
+idicorp-2:
+  alt: 'TODO: alt text (Persian)'
+peygirino-1:
+  alt: 'TODO: alt text (Persian)'
+peygirino-2:
+  alt: 'TODO: alt text (Persian)'
+rooz-todo-1:
+  alt: 'TODO: alt text (Persian)'
+rooz-todo-2:
+  alt: 'TODO: alt text (Persian)'
+sticky-note-1:
+  alt: 'TODO: alt text (Persian)'
+sticky-note-2:
+  alt: 'TODO: alt text (Persian)'

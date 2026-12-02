@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "tagline": {
+        "type": "string",
+        "minLength": 1
+      },
+      "problem": {
+        "type": "string",
+        "minLength": 1
+      },
+      "solution": {
+        "type": "string",
+        "minLength": 1
+      },
+      "role": {
+        "type": "string",
+        "minLength": 1
+      },
+      "architecture": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "required": ["name", "tagline", "problem", "solution", "role", "architecture"],
+    "additionalProperties": false
+  },
+  "properties": {
+    "_meta": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": ["draft", "reviewed"]
+        }
+      }
+    }
+  }
+}

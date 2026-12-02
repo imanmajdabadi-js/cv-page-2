@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../.schema/locale-biography.json
+_meta: { status: draft } # needs native-speaker review
+law:
+  heading: از حقوق تا منطق
+  body: ['TODO: university, years and what made you switch (law narrative)']
+  fromLabel: حقوق و حقوق بین‌الملل
+  toLabel: توسعه‌دهندهٔ فرانت‌اند
+bootcamp:
+  heading: 'TODO: bootcamp heading'
+  body: ['TODO: bootcamp copy']
+  badgeLabel: رتبهٔ اول دوره
+  institution: بوت‌کمپ بامداد

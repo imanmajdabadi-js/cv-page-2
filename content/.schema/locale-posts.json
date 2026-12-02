@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "excerpt": {
+        "type": "string",
+        "minLength": 1
+      },
+      "body": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "required": ["title", "excerpt", "body"],
+    "additionalProperties": false
+  },
+  "properties": {
+    "_meta": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": ["draft", "reviewed"]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1600" viewBox="0 0 2400 1600" role="img" aria-label="PHOTO: human-3">
+  <rect width="2400" height="1600" fill="#1b1f2a"/>
+  <path d="M0 0L2400 1600M2400 0L0 1600" stroke="#39425a" stroke-width="11"/>
+  <rect x="133" y="133" width="2134" height="1334" fill="none" stroke="#5b6890" stroke-width="11" stroke-dasharray="66 44"/>
+  <text x="1200" y="800" fill="#dfe5f7" font-family="system-ui, sans-serif" font-size="133" font-weight="600" text-anchor="middle">PHOTO: human-3</text>
+  <text x="1200" y="986" fill="#8f9bc0" font-family="system-ui, sans-serif" font-size="79" text-anchor="middle">2400 x 1600 placeholder</text>
+</svg>

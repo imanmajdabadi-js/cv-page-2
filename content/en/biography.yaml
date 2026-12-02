@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../.schema/locale-biography.json
+law:
+  heading: From Law to Logic
+  body: ['TODO: university, years and what made you switch (law narrative)']
+  fromLabel: Law & International Law
+  toLabel: Frontend Developer
+bootcamp:
+  heading: 'TODO: bootcamp heading'
+  body: ['TODO: bootcamp copy']
+  badgeLabel: 1st in class
+  institution: Bamdad Bootcamp

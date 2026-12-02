@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../.schema/locale-site.json
+_meta: { status: draft } # needs native-speaker review
+name: ایمان مجدآبادی
+roles: [توسعه‌دهنده فرانت‌اند, مهندس خلاق]
+positioning: 'TODO: 1–2 sentence positioning statement'
+meta:
+  title: ایمان مجدآبادی — توسعه‌دهنده فرانت‌اند / مهندس خلاق
+  description: 'TODO: SEO meta description'
+chapterTitles:
+  entrance: ورودی دیجیتال
+  hero: هویت
+  transformation: نخستین دگرگونی
+  law-to-logic: از حقوق تا منطق
+  bootcamp: لحظهٔ بوت‌کمپ
+  orbit: مدار حرفه‌ای
+  projects: جهان پروژه‌ها
+  layers: لایه‌های مهندسی
+  human: سویهٔ انسانی
+  connection: ارتباط نهایی

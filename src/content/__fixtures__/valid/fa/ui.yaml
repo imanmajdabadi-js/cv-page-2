@@ -1,0 +1,37 @@
+_meta:
+  status: draft
+nav:
+  label: ناوبری اصلی
+  chapters: فصل‌ها
+  openMenu: باز کردن منو
+  closeMenu: بستن منو
+theme:
+  label: پوسته
+  dark: تیره
+  light: روشن
+  switchToDark: تغییر به پوستهٔ تیره
+  switchToLight: تغییر به پوستهٔ روشن
+locale:
+  label: زبان
+  en: English
+  fa: فارسی
+  switchTo: تغییر زبان
+a11y:
+  skipToContent: پرش به محتوای اصلی
+  canvasDescription: صحنهٔ سه‌بعدی متحرک و تزئینی. همهٔ محتوا به صورت متن نیز در
+    همین صفحه در دسترس است.
+  closeDialog: بستن پنجره
+  chapterProgress: فصل {current} از {total}
+common:
+  present: اکنون
+  viewProject: مشاهدهٔ پروژه
+  liveDemo: دمو زنده
+  repository: مخزن کد
+  close: بستن
+  next: بعدی
+  previous: قبلی
+  role: نقش
+  techStack: فناوری‌ها
+  problem: مسئله
+  solution: راه‌حل
+  architecture: معماری
