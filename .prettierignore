@@ -1,0 +1,7 @@
+docs/
+AGENTS.md
+iman_majdabadi_portfolio_request_for_proposal_rfp.md
+pnpm-lock.yaml
+.next/
+playwright-report/
+test-results/
