@@ -25,16 +25,18 @@ describe('loader', () => {
       alt: expect.any(String),
     });
     expect(en.engineering.layers.map((l) => l.id)).toEqual(['ui', 'state']);
-    expect(en.biography.bootcamp).toMatchObject({
-      badgeLabel: '1st in class',
+    expect(en.biography.bootcamps).toHaveLength(2);
+    expect(en.biography.bootcamps[1]).toMatchObject({
+      id: 'bamdad',
+      badgeLabel: 'Top Student in Class',
       photoId: 'bootcamp-photo',
     });
   });
 
   it('sorts by `order`, not file order', async () => {
     const en = await loadLocale('en', VALID_FIXTURE);
-    // fixture lists bamdad first but gives it order 2
-    expect(en.experience.map((e) => e.id)).toEqual(['golrang', 'bamdad']);
+    // fixture lists rashin-teb first (order 1), then nami-gasht (2), golrang (3), bamdad (4)
+    expect(en.experience.map((e) => e.id)).toEqual(['rashin-teb', 'nami-gasht', 'golrang', 'bamdad']);
     await withFixture(async (root, edit) => {
       await edit('shared/projects.yaml', (l) => [
         { ...l[0], order: 9 },

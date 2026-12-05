@@ -1,17 +1,23 @@
 # yaml-language-server: $schema=../.schema/locale-media.json
 # Alt text for every image id in shared/media.yaml.
 portrait:
-  alt: 'TODO: portrait alt text'
+  alt: 'Iman Majdabadi professional portrait'
 og-image:
-  alt: 'TODO: share image alt text'
+  alt: 'Iman Majdabadi portfolio — Frontend Developer / Creative Engineer'
 bootcamp-photo:
-  alt: 'TODO: bootcamp photo alt text'
+  alt: 'Seyyed Khandan Technical Complex bootcamp group photo'
 human-1:
-  alt: 'TODO: photo alt text'
+  alt: 'Iman Majdabadi, professional headshot'
 human-2:
-  alt: 'TODO: photo alt text'
+  alt: 'Iman Majdabadi, working at desk'
 human-3:
-  alt: 'TODO: photo alt text'
+  alt: 'Iman Majdabadi, casual portrait'
+beyond-portrait:
+  alt: 'Iman Majdabadi portrait, thoughtful expression'
+beyond-candid-1:
+  alt: 'Iman Majdabadi in a candid moment, working'
+beyond-candid-2:
+  alt: 'Iman Majdabadi, relaxed and natural'
 logo-bamdad:
   alt: Danesh va Fanavari Bamdad logo
 logo-golrang:
@@ -21,22 +27,22 @@ logo-nami-gasht:
 logo-rashin-teb:
   alt: Rashin Teb Salamat logo
 legal-office-1:
-  alt: 'TODO: describe screenshot 1 of Legal Office Management System'
+  alt: 'Legal Office Management System — case dashboard with timeline and document list'
 legal-office-2:
-  alt: 'TODO: describe screenshot 2 of Legal Office Management System'
+  alt: 'Legal Office Management System — document editor with version history sidebar'
 idicorp-1:
-  alt: 'TODO: describe screenshot 1 of IDICorp'
+  alt: 'IDICorp internal portal — procurement workflow with approval chain visualization'
 idicorp-2:
-  alt: 'TODO: describe screenshot 2 of IDICorp'
+  alt: 'IDICorp admin dashboard — real-time project tracking with financial summaries'
 peygirino-1:
-  alt: 'TODO: describe screenshot 1 of Peygirino Client Dashboard'
+  alt: 'Peygirino traveler app — multi-step flight search with RTL Persian interface'
 peygirino-2:
-  alt: 'TODO: describe screenshot 2 of Peygirino Client Dashboard'
+  alt: 'Peygirino agent panel — manual booking workflow with passenger management'
 rooz-todo-1:
-  alt: 'TODO: describe screenshot 1 of Rooz Persian ToDo'
+  alt: 'Rooz Persian ToDo — task list with Persian calendar date picker and nested tasks'
 rooz-todo-2:
-  alt: 'TODO: describe screenshot 2 of Rooz Persian ToDo'
+  alt: 'Rooz Persian ToDo — tag filtering and keyboard shortcuts overlay'
 sticky-note-1:
-  alt: 'TODO: describe screenshot 1 of Advanced Sticky Note'
+  alt: 'Advanced Sticky Note — infinite canvas with colored notes and connectors'
 sticky-note-2:
-  alt: 'TODO: describe screenshot 2 of Advanced Sticky Note'
+  alt: 'Advanced Sticky Note — zoomed out view showing spatial organization of ideas'

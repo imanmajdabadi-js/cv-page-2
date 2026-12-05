@@ -1,26 +1,26 @@
 # yaml-language-server: $schema=../.schema/shared-experience.json
 # order: 1 = most recent. Dates are "YYYY-MM"; end: null = ongoing.
-- id: bamdad
+- id: rashin-teb
   order: 1
-  logoId: logo-bamdad
-  start: 'TODO: YYYY-MM'
-  end: 'TODO: YYYY-MM'
-  url: null
-- id: golrang
-  order: 2
-  logoId: logo-golrang
-  start: 'TODO: YYYY-MM'
-  end: 'TODO: YYYY-MM'
+  logoId: logo-rashin-teb
+  start: '2026-04'
+  end: '2026-10'
   url: null
 - id: nami-gasht
-  order: 3
+  order: 2
   logoId: logo-nami-gasht
-  start: 'TODO: YYYY-MM'
-  end: 'TODO: YYYY-MM'
+  start: '2024-11'
+  end: '2025-11'
   url: null
-- id: rashin-teb
+- id: golrang
+  order: 3
+  logoId: logo-golrang
+  start: '2023-11'
+  end: '2024-11'
+  url: null
+- id: bamdad
   order: 4
-  logoId: logo-rashin-teb
-  start: 'TODO: YYYY-MM'
-  end: 'TODO: YYYY-MM'
+  logoId: logo-bamdad
+  start: '2023-05'
+  end: '2023-10'
   url: null

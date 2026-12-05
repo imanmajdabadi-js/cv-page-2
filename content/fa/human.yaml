@@ -1,5 +1,8 @@
 # yaml-language-server: $schema=../.schema/locale-human.json
-_meta: { status: draft } # needs native-speaker review
-heading: 'TODO: heading'
-paragraphs: ['TODO: editorial copy (interests, values, what you are like to work with)']
-pullQuote: 'TODO: pull quote'
+_meta: { status: reviewed }
+heading: 'کدها بخشی از من‌اند، نه تمام من.'
+paragraphs:
+  - 'من از دنیای حقوق وارد برنامه‌نویسی شدم؛ شاید برای همین، همیشه برام مهم بوده پشت هر سیستم و هر تصمیم، آدم‌هایی رو ببینم که قراره باهاش کار کنن.'
+  - 'توسعه فرانت‌اند برای من فقط ساختن یک رابط کاربری نیست. دوست دارم بفهمم یک محصول چرا ساخته شده، چه مشکلی رو حل می‌کنه و چطور می‌شه تجربه کار باهاش رو بهتر کرد.'
+  - 'بیرون از کد، هنوز هم همون آدم کنجکاوی‌ام که دوست داره چیزهای تازه یاد بگیره، ایده‌ها رو از زاویه‌های مختلف ببینه و با آدم‌هایی کار کنه که از فکر کردن و ساختن لذت می‌برن.'
+pullQuote: 'کمی بیشتر درباره آدمی که پشت این کدهاست.'

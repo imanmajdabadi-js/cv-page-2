@@ -22,19 +22,60 @@
   height: 1600
   kind: photo
   todo: 'TODO: supply human-1.avif (>= 2400px long edge)'
+- id: human-2
+  src: /images/placeholders/human-2.svg
+  width: 1600
+  height: 2400
+  kind: photo
+  todo: 'TODO: supply human-2.avif (>= 2400px long edge)'
+- id: human-3
+  src: /images/placeholders/human-3.svg
+  width: 2400
+  height: 1600
+  kind: photo
+  todo: 'TODO: supply human-3.avif (>= 2400px long edge)'
+- id: beyond-portrait
+  src: /iman-images/iman-2.jpg
+  width: 1800
+  height: 2400
+  kind: photo
+  todo: 'Using actual photo from public/iman-images/'
+- id: beyond-candid-1
+  src: /iman-images/iman-4.png
+  width: 2400
+  height: 1800
+  kind: photo
+  todo: 'Using actual photo from public/iman-images/'
+- id: beyond-candid-2
+  src: /iman-images/photo_5780856879423623679_y.jpg
+  width: 2400
+  height: 1600
+  kind: photo
+  todo: 'Using actual photo from public/iman-images/'
 - id: logo-bamdad
-  src: /images/placeholders/logo-bamdad.svg
+  src: /Logos/Danesh-vanaavari%20Bamdad%20logo.jfif
   width: 512
   height: 512
   kind: logo
-  todo: 'TODO: supply logo-bamdad.svg (SVG preferred, else transparent PNG >= 512px)'
+  todo: 'Using actual logo from public/Logos/'
 - id: logo-golrang
-  src: /images/placeholders/logo-golrang.svg
+  src: /Logos/GolpakhsheAval%20logo.png
   width: 512
   height: 512
   kind: logo
-  todo: 'TODO: supply logo-golrang.svg (SVG preferred, else transparent PNG >=
-    512px)'
+  todo: 'Using actual logo from public/Logos/'
+- id: logo-nami-gasht
+  src: /Logos/NamiGasht%20logo.png
+  width: 512
+  height: 512
+  kind: logo
+  todo: 'Using actual logo from public/Logos/'
+- id: logo-rashin-teb
+  src: /Logos/RashinTebeSalamat%20logo.png
+  width: 512
+  height: 512
+  kind: logo
+  todo: 'Using actual logo from public/Logos/'
 - id: legal-office-1
   src: /images/placeholders/legal-office-1.svg
   width: 1920

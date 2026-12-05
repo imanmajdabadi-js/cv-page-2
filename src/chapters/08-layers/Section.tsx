@@ -1,5 +1,6 @@
 import { getLocale } from 'next-intl/server';
 import { getContentProvider } from '@/content/provider';
+import { localeDir } from '@/i18n/config';
 import type { ChapterSectionProps } from '../types';
 import { definition } from './definition';
 import { LayersView } from './LayersView';
@@ -17,10 +18,11 @@ async function LayersBody() {
     description: l.description,
     skills: l.skills,
   }));
+  const dir = localeDir[locale];
   return (
     <>
       <p className="text-muted text-scrim max-w-xl break-words">{engineering.intro}</p>
-      <LayersView layers={layers} />
+      <LayersView layers={layers} dir={dir} />
     </>
   );
 }

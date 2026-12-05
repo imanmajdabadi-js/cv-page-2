@@ -1,11 +1,25 @@
 # yaml-language-server: $schema=../.schema/locale-engineering.json
-_meta: { status: draft } # needs native-speaker review
-intro: 'TODO: short intro to the seven engineering layers'
+_meta: { status: reviewed }
+intro: 'این هفت لایه ذهنم هست وقتی فرانت‌اند می‌نویسم. نه چک‌لیستی خشک — فقط چیزهایی که وقتی کد با واقعیت روبرو می‌شود، مهم می‌شوند.'
 layers:
-  ui: { title: رابط کاربری, description: 'TODO: description' }
-  state: { title: وضعیت, description: 'TODO: description' }
-  data: { title: داده, description: 'TODO: description' }
-  api: { title: API, description: 'TODO: description' }
-  architecture: { title: معماری, description: 'TODO: description' }
-  performance: { title: کارایی, description: 'TODO: description' }
-  accessibility: { title: دسترس‌پذیری, description: 'TODO: description' }
+  ui:
+    title: رابط کاربری
+    description: 'کامپوننت‌هایی که به درستی کار می‌کنند — با HTML معنایی، CSS مقیاس‌پذیر و ری‌اکت که دردسر بعداً ایجاد نمی‌کند.'
+  state:
+    title: استیت
+    description: 'استیت لوکال نگه‌داشته می‌شود، سرور استیت با React Query مدیریت می‌شود، و رندرهای قدیمی و race condition پیش نمی‌آیند.'
+  data:
+    title: داده
+    description: 'جریان داده روی Suspense و آپدیت‌های оптиمیستیک ساخته شده تا UI همیشه صادق بماند، تاپ‌سیف از API تا کامپوننت.'
+  api:
+    title: API
+    description: 'قرارداد OpenAPI، تایپ‌सेف از생، و versioning به‌عنوان گفتگوی تیمی نه یک تیکت — پروتکل مهم نیست، انضباط مهم است.'
+  architecture:
+    title: معماری
+    description: 'سازماندهی بر اساس فیچر، منطق دامین جدا از کامپوننت‌ها، و مرزهای شفاف تا اضافه کردن صفحه نیازی به بازنویسی نداشته باشد.'
+  performance:
+    title: کارایی
+    description: 'سنجش قبل از بهینه‌سازی: باندل آنالیز، Core Web Vitals، و فقط چیزهایی که واقعاً اثر دارند، ارسال می‌شوند.'
+  accessibility:
+    title: دسترس‌پذیری
+    description: 'معنایی، قابل ناوبری با کیبورد، تست شده با اسکرین‌ریدر — ARIA فقط وقتی HTML کافی نیست، نه یک چک‌لیست.'

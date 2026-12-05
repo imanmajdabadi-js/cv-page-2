@@ -1,8 +1,23 @@
 import { z } from 'zod';
 import { mediaIdSchema, todo, yearSchema } from './common';
 
+const bootcampEntryShared = z.strictObject({
+  id: z.string(),
+  order: z.number().int().nonnegative(),
+  year: yearSchema,
+  photoId: mediaIdSchema.nullable(),
+});
+
+const bootcampEntryLocale = z.strictObject({
+  id: z.string(),
+  heading: todo(),
+  body: z.array(todo()).min(1),
+  badgeLabel: z.string().optional(),
+  institution: todo(),
+});
+
 export const biographyShared = z.strictObject({
-  bootcamp: z.strictObject({ year: yearSchema, photoId: mediaIdSchema.nullable() }),
+  bootcamps: z.array(bootcampEntryShared).min(1),
   law: z.strictObject({ years: todo() }),
 });
 
@@ -13,16 +28,12 @@ export const biographyLocale = z.strictObject({
     fromLabel: todo(),
     toLabel: todo(),
   }),
-  bootcamp: z.strictObject({
-    heading: todo(),
-    body: z.array(todo()).min(1),
-    badgeLabel: todo(),
-    institution: todo(),
-  }),
+  bootcamps: z.array(bootcampEntryLocale).min(1),
 });
 
 export type Biography = {
   law: z.infer<typeof biographyShared>['law'] & z.infer<typeof biographyLocale>['law'];
-  bootcamp: z.infer<typeof biographyShared>['bootcamp'] &
-    z.infer<typeof biographyLocale>['bootcamp'];
+  bootcamps: Array<
+    z.infer<typeof bootcampEntryShared> & z.infer<typeof bootcampEntryLocale>
+  >;
 };

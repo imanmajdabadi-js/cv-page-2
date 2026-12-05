@@ -6,10 +6,24 @@ bootcamp-photo:
   alt: 'TODO: bootcamp photo alt text'
 human-1:
   alt: 'TODO: photo alt text'
+human-2:
+  alt: 'TODO: photo alt text'
+human-3:
+  alt: 'TODO: photo alt text'
+beyond-portrait:
+  alt: 'Iman Majdabadi portrait, thoughtful expression'
+beyond-candid-1:
+  alt: 'Iman Majdabadi in a candid moment, working'
+beyond-candid-2:
+  alt: 'Iman Majdabadi, relaxed and natural'
 logo-bamdad:
   alt: Danesh va Fanavari Bamdad logo
 logo-golrang:
   alt: Golpakhsh Aval / Golrang Industrial Group logo
+logo-nami-gasht:
+  alt: Nami Gasht Iranian logo
+logo-rashin-teb:
+  alt: Rashin Teb Salamat logo
 legal-office-1:
   alt: 'TODO: describe screenshot 1 of Legal Office Management System'
 idicorp-1:

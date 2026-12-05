@@ -9,7 +9,12 @@ const site = {
   social: { linkedin: 'https://linkedin.com/in/x', github: null },
   ogImageId: 'og',
 } as unknown as Site;
-const bio = { bootcamp: { institution: 'Bamdad Bootcamp' } } as unknown as Biography;
+const bio = {
+  bootcamps: [
+    { order: 1, institution: 'First Bootcamp' },
+    { order: 2, institution: 'Bamdad Bootcamp' },
+  ],
+} as unknown as Biography;
 const exp = [
   { order: 2, company: 'Old', url: null },
   { order: 1, company: 'TODO: company', url: null },

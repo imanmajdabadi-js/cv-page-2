@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../.schema/locale-ui.json
-_meta: { status: draft } # needs native-speaker review
+_meta: { status: reviewed }
 orbit:
   listLabel: شرکت‌ها
   announce: '{role} در {company}'
@@ -71,3 +71,10 @@ projects:
   nextProject: پروژهٔ بعدی
   opensInNewTab: (در تب جدید باز می‌شود)
   year: سال
+human:
+  sectionLabel: فراتر از رابط کاربری
+  personalities:
+    label: شخصیت
+    curiosity: کنجکاوی
+    perspective: نگاه متفاوت
+    people: آدم‌ها

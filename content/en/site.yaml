@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=../.schema/locale-site.json
 name: Iman Majdabadi
 roles: [Frontend Developer, Creative Engineer]
-positioning: 'TODO: 1–2 sentence positioning statement'
+positioning: 'Frontend Developer focused on building precise, performant, and maintainable user interfaces with React and Next.js.'
 meta:
   title: Iman Majdabadi — Frontend Developer / Creative Engineer
-  description: 'TODO: SEO meta description'
+  description: 'Frontend developer and creative engineer specializing in React, Next.js, and TypeScript. Building accessible, performant web experiences with clean architecture and attention to detail.'
 chapterTitles:
   entrance: Digital Entrance
   hero: Hero Identity

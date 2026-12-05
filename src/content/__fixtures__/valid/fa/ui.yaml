@@ -35,3 +35,44 @@ common:
   problem: مسئله
   solution: راه‌حل
   architecture: معماری
+contact:
+  links:
+    heading: تماس مستقیم
+    external: (در تب جدید باز می‌شود)
+    phone: تلفن
+  form:
+    legend: ارسال پیام
+    charCount: '{count, number} / {max, number}'
+    summary: لطفاً فیلدهای مشخص‌شده را اصلاح کنید و دوباره تلاش کنید.
+    errorTitle: پیام شما ارسال نشد
+    retry: تلاش دوباره
+    successTitle: پیام ارسال شد
+    sendAnother: ارسال پیام دیگر
+    notConfigured: فرم تماس در حال حاضر در دسترس نیست. لطفاً از پیوند ایمیل استفاده کنید.
+    validation: برخی اطلاعات پذیرفته نشد. لطفاً فیلدها را بررسی کنید و دوباره تلاش کنید.
+  footer:
+    copyright: '© {year} {name}'
+    backToTop: بازگشت به بالا
+layers:
+  listLabel: لایه‌های مهندسی
+  counter: '{current} / {total}'
+  mapLabel: پیمایش لایه‌ها
+  goTo: 'رفتن به لایه {n}: {title}'
+  skills: مهارت‌ها و ابزارها
+projects:
+  listLabel: پروژه‌ها
+  gallery: تصاویر
+  prevScreenshot: تصویر قبلی
+  nextScreenshot: تصویر بعدی
+  screenshotCount: 'تصویر {current} از {total}'
+  prevProject: پروژهٔ قبلی
+  nextProject: پروژهٔ بعدی
+  opensInNewTab: (در تب جدید باز می‌شود)
+  year: سال
+human:
+  sectionLabel: فراتر از رابط کاربری
+  personalities:
+    label: شخصیت
+    curiosity: کنجکاوی
+    perspective: نگاه متفاوت
+    people: آدم‌ها

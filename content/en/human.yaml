@@ -1,4 +1,7 @@
 # yaml-language-server: $schema=../.schema/locale-human.json
-heading: 'TODO: heading'
-paragraphs: ['TODO: editorial copy (interests, values, what you are like to work with)']
-pullQuote: 'TODO: pull quote'
+heading: "I build interfaces, but there's more to me than pixels and components."
+paragraphs:
+  - "I came into software development from a background in law. Maybe that's why I've always been interested in the people behind systems, decisions, and the products we build."
+  - "For me, frontend development is more than putting interfaces together. I like understanding why a product exists, what problem it solves, and how the experience can be made better."
+  - "Beyond code, I'm still the same curious person who enjoys learning new things, looking at ideas from different perspectives, and working with people who care about what they create."
+pullQuote: "A little more about the person behind the pixels."

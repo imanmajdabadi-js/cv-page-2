@@ -189,7 +189,10 @@ export async function loadContent(root: string = DEFAULT_CONTENT_ROOT): Promise<
       check('site', 'portraitId', sSite.portraitId);
       check('site', 'ogImageId', sSite.ogImageId);
     }
-    if (sBio) check('biography', 'bootcamp.photoId', sBio.bootcamp.photoId);
+    if (sBio)
+      sBio.bootcamps.forEach((bc, i) =>
+        check('biography', `bootcamps[${i}].photoId`, bc.photoId),
+      );
     sExp?.forEach((e) => check('experience', `${e.id}.logoId`, e.logoId));
     sProj?.forEach((p) =>
       p.screenshots.forEach((id, i) => check('projects', `${p.id}.screenshots[${i}]`, id)),
@@ -223,6 +226,8 @@ export async function loadContent(root: string = DEFAULT_CONTENT_ROOT): Promise<
     const layers = sEng && eng ? merge(locale, 'engineering', sEng, eng.layers) : undefined;
     const mediaList = sMedia && media ? merge(locale, 'media', sMedia, media) : undefined;
     const postList = sPosts && posts ? merge(locale, 'posts', sPosts, posts) : undefined;
+    const bioLocalMap = bio ? Object.fromEntries(bio.bootcamps.map((b) => [b.id, b])) : {};
+    const bootcamps = sBio && bio ? merge(locale, 'biography', sBio.bootcamps, bioLocalMap) : undefined;
 
     if (
       sSite &&
@@ -241,6 +246,7 @@ export async function loadContent(root: string = DEFAULT_CONTENT_ROOT): Promise<
       mediaList &&
       ui &&
       postList &&
+      bootcamps &&
       !issues.some((i) => i.scope === locale)
     ) {
       bundles[locale] = {
@@ -249,7 +255,7 @@ export async function loadContent(root: string = DEFAULT_CONTENT_ROOT): Promise<
         hero,
         biography: {
           law: { ...sBio.law, ...bio.law },
-          bootcamp: { ...sBio.bootcamp, ...bio.bootcamp },
+          bootcamps,
         },
         experience,
         projects,

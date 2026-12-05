@@ -72,7 +72,8 @@ export function buildJsonLd({ locale, site, biography, experience, projects }: J
   const base = getSiteUrl();
   const latest = [...experience].sort((a, b) => a.order - b.order)[0];
   const sameAs = [site.social.linkedin, site.social.github].filter((u): u is string => !!u);
-  const institution = real(biography.bootcamp.institution);
+  const latestBootcamp = [...biography.bootcamps].sort((a, b) => a.order - b.order).pop();
+  const institution = real(latestBootcamp?.institution);
 
   const person = clean({
     '@type': 'Person',

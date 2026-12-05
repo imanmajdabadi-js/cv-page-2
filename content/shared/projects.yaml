@@ -1,41 +1,41 @@
 # yaml-language-server: $schema=../.schema/shared-projects.json
 - id: legal-office
   order: 1
-  year: 'TODO: year'
-  tech: ['TODO: confirm stack']
+  year: '2022'
+  tech: ['React', 'TypeScript', 'Redux Toolkit', 'Tailwind CSS', 'Vite']
   screenshots: [legal-office-1, legal-office-2]
   demoUrl: null
   repoUrl: null
   featured: true
 - id: idicorp
   order: 2
-  year: 'TODO: year'
-  tech: ['TODO: confirm stack']
+  year: '2023'
+  tech: ['Next.js', 'React', 'TypeScript', 'Redux Toolkit', 'Tailwind CSS']
   screenshots: [idicorp-1, idicorp-2]
   demoUrl: null
   repoUrl: null
   featured: true
 - id: peygirino
   order: 3
-  year: 'TODO: year'
-  tech: ['TODO: confirm stack']
+  year: '2023'
+  tech: ['Next.js', 'React', 'TypeScript', 'Redux Toolkit', 'RTK Query', 'i18n']
   screenshots: [peygirino-1, peygirino-2]
   demoUrl: null
   repoUrl: null
   featured: true
 - id: rooz-todo
   order: 4
-  year: 'TODO: year'
-  tech: ['TODO: confirm stack']
+  year: '2024'
+  tech: ['React', 'TypeScript', 'Vite', 'Zustand', 'IndexedDB', 'PWA']
   screenshots: [rooz-todo-1, rooz-todo-2]
   demoUrl: null
-  repoUrl: null
+  repoUrl: 'https://github.com/imanmajdabadi/rooz'
   featured: false
 - id: sticky-note
   order: 5
-  year: 'TODO: year'
-  tech: ['TODO: confirm stack']
+  year: '2024'
+  tech: ['React', 'TypeScript', 'Vite', 'Canvas API', 'Framer Motion', 'Zustand']
   screenshots: [sticky-note-1, sticky-note-2]
   demoUrl: null
-  repoUrl: null
+  repoUrl: 'https://github.com/imanmajdabadi/sticky-notes'
   featured: false

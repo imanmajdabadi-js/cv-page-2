@@ -1,5 +1,11 @@
-bootcamp:
-  year: 'TODO: bootcamp graduation year'
-  photoId: bootcamp-photo
+bootcamps:
+  - id: seyyed-khandan
+    order: 1
+    year: '1398'
+    photoId: bootcamp-photo
+  - id: bamdad
+    order: 2
+    year: '1402'
+    photoId: bootcamp-photo
 law:
   years: 'TODO: years studied law (e.g. 2012–2016)'

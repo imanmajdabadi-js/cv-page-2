@@ -4,9 +4,16 @@ law:
     - 'TODO: university, years and what made you switch (law narrative)'
   fromLabel: Law & International Law
   toLabel: Software & UI Engineering
-bootcamp:
-  heading: 'TODO: bootcamp heading'
-  body:
-    - 'TODO: bootcamp copy'
-  badgeLabel: 1st in class
-  institution: Bamdad Bootcamp
+bootcamps:
+  - id: seyyed-khandan
+    heading: 'Seyyed Khandan Technical Complex'
+    body:
+      - 'In 2019, I completed a frontend development course at Seyyed Khandan Technical Complex, covering HTML, CSS, and JavaScript.'
+    badgeLabel: ''
+    institution: 'Seyyed Khandan Technical Complex'
+  - id: bamdad
+    heading: 'Where My Professional Frontend Journey Began'
+    body:
+      - 'In 2023, I attended the web development bootcamp at Bamdad Institute of Science and Technology, where I worked on the fundamentals of HTML, CSS, and JavaScript. At the end of the program, I was selected as the top-performing student in my class by the instructor, Mahdiar Mansouri. More importantly, this experience opened the door to my professional career, leading to my first job opportunity at the same organization.'
+    badgeLabel: 'Top Student in Class'
+    institution: 'Bamdad Institute of Science and Technology'

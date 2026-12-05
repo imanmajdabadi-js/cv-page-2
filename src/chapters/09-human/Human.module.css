@@ -59,3 +59,122 @@
   padding-block-start: 0.06em;
   color: var(--accent);
 }
+
+/* Main photo styling */
+.mainPhoto .photo {
+  border-radius: 0.75rem;
+  box-shadow:
+    0 0 0 1px var(--line),
+    0 24px 48px -12px color-mix(in srgb, var(--bg) 80%, transparent);
+}
+.mainPhoto .photoImg {
+  border-radius: 0.75rem;
+}
+
+/* Personality row - horizontal scroll on mobile, flex on desktop */
+.personalityRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.personalityPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1rem;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 9999px;
+  color: var(--text);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s,
+    transform 0.15s;
+  white-space: nowrap;
+}
+.personalityPill:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface-2));
+}
+.personalityPill:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.personalityPill:active {
+  transform: scale(0.97);
+}
+
+.personalityIcon {
+  display: inline-flex;
+  size: 1rem;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.personalityLabel {
+  font-family: var(--font-body);
+}
+
+/* Grid adjustments for the new layout */
+.root[data-layout='single'] .mainPhoto {
+  max-width: 480px;
+  margin-inline: auto;
+}
+
+/* Mobile: stack the secondary photos below */
+@media (max-width: 767px) {
+  .personalityRow {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 0.5rem;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+  .personalityPill {
+    flex-shrink: 0;
+    scroll-snap-align: start;
+  }
+}
+
+/* Signature - appears at the end of the chapter */
+.signatureWrapper {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  max-width: 300px;
+}
+
+.signature {
+  width: 100%;
+  height: auto;
+  max-height: 80px;
+}
+
+.signatureLabel {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  color: var(--muted);
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
+/* Reduced motion: show signature immediately */
+@media (prefers-reduced-motion: reduce) {
+  .signature path {
+    stroke-dashoffset: 0 !important;
+    opacity: 1 !important;
+  }
+  .signature circle {
+    opacity: 1 !important;
+    transform: scale(1) !important;
+  }
+}

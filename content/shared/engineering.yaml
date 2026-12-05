@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=../.schema/shared-engineering.json
-- { id: ui, order: 1, skills: ['TODO: skills and tools'] }
-- { id: state, order: 2, skills: ['TODO: skills and tools'] }
-- { id: data, order: 3, skills: ['TODO: skills and tools'] }
-- { id: api, order: 4, skills: ['TODO: skills and tools'] }
-- { id: architecture, order: 5, skills: ['TODO: skills and tools'] }
-- { id: performance, order: 6, skills: ['TODO: skills and tools'] }
-- { id: accessibility, order: 7, skills: ['TODO: skills and tools'] }
+- { id: ui, order: 1, skills: ['React', 'TypeScript', 'Tailwind CSS', 'CSS Variables', 'Radix UI', 'Framer Motion', 'Storybook'] }
+- { id: state, order: 2, skills: ['React Query', 'Redux Toolkit', 'Zustand', 'Context API', 'Signals'] }
+- { id: data, order: 3, skills: ['React Query', 'SWR', 'GraphQL (Apollo/urql)', 'tRPC', 'Zod', 'Optimistic UI'] }
+- { id: api, order: 4, skills: ['OpenAPI/Swagger', 'TypeScript codegen', 'REST', 'GraphQL', 'tRPC', 'Hono'] }
+- { id: architecture, order: 5, skills: ['Feature-based folders', 'Domain-driven design', 'Module boundaries', 'Monorepo (Turborepo)', 'Micro frontends'] }
+- { id: performance, order: 6, skills: ['Bundle analysis', 'Core Web Vitals', 'Streaming SSR', 'React Server Components', 'Code splitting', 'Lighthouse CI'] }
+- { id: accessibility, order: 7, skills: ['WCAG 2.1 AA', 'Screen readers (NVDA/VoiceOver)', 'Keyboard navigation', 'ARIA patterns', 'axe-core', 'Focus management'] }

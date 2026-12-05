@@ -6,9 +6,16 @@ law:
     - 'TODO: university, years and what made you switch (law narrative)'
   fromLabel: حقوق و حقوق بین‌الملل
   toLabel: مهندسی نرم‌افزار و رابط کاربری
-bootcamp:
-  heading: 'TODO: bootcamp heading'
-  body:
-    - 'TODO: bootcamp copy'
-  badgeLabel: رتبهٔ اول دوره
-  institution: بوت‌کمپ بامداد
+bootcamps:
+  - id: seyyed-khandan
+    heading: 'مجتمع فنی سیدخندان'
+    body:
+      - 'در سال ۱۳۹۸، دوره آموزش HTML، CSS و JavaScript را در مجتمع فنی سیدخندان گذراندم.'
+    badgeLabel: ''
+    institution: 'مجتمع فنی سیدخندان'
+  - id: bamdad
+    heading: 'نقطه شروع مسیر حرفه‌ای من در توسعه وب'
+    body:
+      - 'در سال ۱۴۰۲، در بوت‌کمپ توسعه وب دانش و فناوری بامداد، مبانی HTML، CSS و JavaScript را به‌صورت عملی دنبال کردم. در پایان دوره، به انتخاب استاد وقت، مهدیار منصوری، به‌عنوان نفر اول کلاس انتخاب شدم. این تجربه فراتر از یک دوره آموزشی بود؛ زمینه ورود من به بازار کار را فراهم کرد و اولین فرصت شغلی‌ام در همان مجموعه شکل گرفت.'
+    badgeLabel: 'رتبه اول کلاس'
+    institution: 'دانش و فناوری بامداد'

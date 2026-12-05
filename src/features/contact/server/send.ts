@@ -38,7 +38,7 @@ export async function sendContactEmail(
   if (!to || !from) return 'not_configured';
 
   try {
-    const { error } = await new Resend(apiKey).emails.send({
+    const { error, data } = await new Resend(apiKey).emails.send({
       from,
       to,
       replyTo: input.email,
@@ -46,8 +46,14 @@ export async function sendContactEmail(
       text: buildText(input, meta),
       html: buildHtml(input, meta),
     });
-    return error ? 'failed' : 'sent';
-  } catch {
+    if (error) {
+      console.error(`[contact ${requestId}] Resend error:`, JSON.stringify(error));
+      return 'failed';
+    }
+    console.info(`[contact ${requestId}] Email sent successfully:`, data?.id);
+    return 'sent';
+  } catch (err) {
+    console.error(`[contact ${requestId}] Resend exception:`, err);
     return 'failed';
   }
 }

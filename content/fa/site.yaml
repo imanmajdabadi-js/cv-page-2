@@ -1,11 +1,11 @@
 # yaml-language-server: $schema=../.schema/locale-site.json
-_meta: { status: draft } # needs native-speaker review
+_meta: { status: reviewed }
 name: ایمان مجدآبادی
 roles: [توسعه‌دهنده فرانت‌اند, مهندس خلاق]
-positioning: 'TODO: 1–2 sentence positioning statement'
+positioning: 'توسعه‌دهنده فرانت‌اند با تمرکز بر ساخت رابط‌های کاربری دقیق، سریع و قابل نگهداری با React و Next.js.'
 meta:
   title: ایمان مجدآبادی — توسعه‌دهنده فرانت‌اند / مهندس خلاق
-  description: 'TODO: SEO meta description'
+  description: 'توسعه‌دهنده فرانت‌اند و مهندس خلاق متخصص در React، Next.js و TypeScript. سازنده تجربیات وب دسترس‌پذیر، پرکارایی و با معماری تمیز و دقت در جزئیات.'
 chapterTitles:
   entrance: ورودی دیجیتال
   hero: هویت

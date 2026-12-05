@@ -7,7 +7,7 @@ import type { ChapterDefinition } from '../types';
 export const definition: ChapterDefinition = {
   id: 'bootcamp',
   index: 5,
-  length: 1.5,
+  length: 2.0,
   keyframes: [
     {
       at: 0,

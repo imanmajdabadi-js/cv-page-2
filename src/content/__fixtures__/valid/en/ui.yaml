@@ -33,3 +33,44 @@ common:
   problem: Problem
   solution: Solution
   architecture: Architecture
+contact:
+  links:
+    heading: Reach me directly
+    external: (opens in a new tab)
+    phone: Phone
+  form:
+    legend: Send a message
+    charCount: '{count, number} / {max, number}'
+    summary: Please fix the highlighted fields and try again.
+    errorTitle: Your message was not sent
+    retry: Try again
+    successTitle: Message sent
+    sendAnother: Send another message
+    notConfigured: The contact form is not available right now. Please use the email link instead.
+    validation: Some details were not accepted. Please check the fields and try again.
+  footer:
+    copyright: '© {year} {name}'
+    backToTop: Back to top
+layers:
+  listLabel: Engineering layers
+  counter: '{current} / {total}'
+  mapLabel: Layer navigation
+  goTo: 'Go to layer {n}: {title}'
+  skills: Skills and tools
+projects:
+  listLabel: Projects
+  gallery: Screenshots
+  prevScreenshot: Previous screenshot
+  nextScreenshot: Next screenshot
+  screenshotCount: 'Screenshot {current} of {total}'
+  prevProject: Previous project
+  nextProject: Next project
+  opensInNewTab: (opens in new tab)
+  year: Year
+human:
+  sectionLabel: BEYOND THE INTERFACE
+  personalities:
+    label: Personality
+    curiosity: Curiosity
+    perspective: Perspective
+    people: People

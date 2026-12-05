@@ -5,6 +5,7 @@ export const siteShared = z.strictObject({
   siteUrl: urlSchema,
   email: todoOr(z.email(), 'an email address'),
   social: z.strictObject({ linkedin: urlOrNull, github: urlOrNull }),
+  phone: z.string().optional().nullable(),
   portraitId: mediaIdSchema,
   ogImageId: mediaIdSchema,
 });

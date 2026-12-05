@@ -1,11 +1,29 @@
 # yaml-language-server: $schema=../.schema/locale-biography.json
 law:
   heading: From Law to Logic
-  body: ['TODO: university, years and what made you switch (law narrative)']
+  body:
+    - >-
+      My academic background is in Law, with a Bachelor's degree in Law and a
+      Master's degree in International Law. Studying these fields taught me to
+      analyze complex problems, pay attention to detail, and approach challenges
+      in a structured way. Over time, my interest in building digital products
+      and solving problems through code became stronger. I pursued that interest
+      through self-directed learning and hands-on projects, gradually
+      transitioning into frontend development. Today, my legal background remains
+      part of how I approach software engineering: a different field, but a
+      useful way of thinking.
   fromLabel: Law & International Law
   toLabel: Frontend Developer
-bootcamp:
-  heading: 'TODO: bootcamp heading'
-  body: ['TODO: bootcamp copy']
-  badgeLabel: 1st in class
-  institution: Bamdad Bootcamp
+bootcamps:
+  - id: seyyed-khandan
+    heading: 'Seyyed Khandan Technical Complex'
+    body:
+      - 'In 2019, I completed a frontend development course at Seyyed Khandan Technical Complex, covering HTML, CSS, and JavaScript. This was one of my early steps in learning web development and understanding how web user interfaces are structured and implemented.'
+    badgeLabel: ''
+    institution: 'Seyyed Khandan Technical Complex'
+  - id: bamdad
+    heading: 'Where My Professional Frontend Journey Began'
+    body:
+      - 'In 2023, I attended the web development bootcamp at Bamdad Institute of Science and Technology, where I worked on the fundamentals of HTML, CSS, and JavaScript. At the end of the program, I was selected as the top-performing student in my class by the instructor, Mahdiar Mansouri. More importantly, this experience opened the door to my professional career, leading to my first job opportunity at the same organization.'
+    badgeLabel: 'Top Student in Class'
+    institution: 'Bamdad Institute of Science and Technology'

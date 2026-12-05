@@ -1,9 +1,10 @@
 # yaml-language-server: $schema=../.schema/shared-site.json
 # Non-translatable site data. Unknown values are "TODO: …" or null.
-siteUrl: 'TODO: production site URL'
-email: 'TODO: contact email address'
+siteUrl: 'https://imanmajdabadi.com'
+email: 'iman.majdabadi@proton.me'
 social:
-  linkedin: null
-  github: null
+  linkedin: 'https://www.linkedin.com/in/iman-majdabadi-farahani/'
+  github: 'https://github.com/imanmajdabadi'
+phone: '+98 912 718 7925'
 portraitId: portrait
 ogImageId: og-image

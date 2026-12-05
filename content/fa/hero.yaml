@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../.schema/locale-hero.json
-_meta: { status: draft } # needs native-speaker review
+_meta: { status: reviewed }
 eyebrow: توسعه‌دهنده فرانت‌اند / مهندس خلاق
 headline: [ایمان, مجدآبادی]
-subline: 'TODO: hero subline'
+subline: 'من اینترفیس می‌سازم که حس خوبی بدهند — سریع، دسترس‌پذیر، و با دقتِ کاردان. از حقوق تا منطق، هر خط کد یک گفتگوست.'
 scrollHint: برای کاوش اسکرول کنید

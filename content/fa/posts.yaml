@@ -1,3 +1,3 @@
 # yaml-language-server: $schema=../.schema/locale-posts.json
-_meta: { status: draft } # needs native-speaker review
+_meta: { status: reviewed }
 # Reserved for a future blog. Not rendered.

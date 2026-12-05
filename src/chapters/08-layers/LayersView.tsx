@@ -17,7 +17,7 @@ export interface LayerView {
  * CSS 3D exploded stack for `low` tier / no WebGL. `--explode` is written straight to the DOM
  * from a store subscription (no React re-render per frame).
  */
-function CardStack({ layers, active }: { layers: LayerView[]; active: number }) {
+function CardStack({ layers, active, dir }: { layers: LayerView[]; active: number; dir: 'ltr' | 'rtl' }) {
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const write = (p: number) => {
@@ -33,33 +33,46 @@ function CardStack({ layers, active }: { layers: LayerView[]; active: number }) 
     });
   }, []);
   const mid = (layers.length - 1) / 2;
+  // In RTL, flip the Z rotation so cards fan in the correct visual direction
+  const rotateZ = dir === 'rtl' ? '22deg' : '-22deg';
+  // In RTL, reverse the stacking order so the active card appears on the correct side
+  const zIndexMultiplier = dir === 'rtl' ? -1 : 1;
+  // Wider container for RTL to accommodate fanned cards + Persian text
+  const containerMaxWidth = dir === 'rtl' ? 'max-w-md' : 'max-w-sm';
+  // RTL needs larger gap & lift so fanned cards separate cleanly; LTR keeps original values
+  const gapMultiplier = dir === 'rtl' ? '4.5rem' : '2.2rem';
+  const activeLift = dir === 'rtl' ? '2.5rem' : '0.8rem';
+
   return (
     <div
       aria-hidden="true"
       data-layers-cards
-      className="relative mx-auto h-56 w-full max-w-sm overflow-x-clip [perspective:900px] sm:h-72"
+      className={`relative mx-auto h-56 w-full ${containerMaxWidth} overflow-x-clip [perspective:900px] sm:h-72`}
     >
       <div
         ref={ref}
-        className="absolute inset-0 [transform:translateY(-0.5rem)_rotateX(55deg)_rotateZ(-22deg)] [--explode:0] [--gap:calc(0.25rem+var(--explode)*2.2rem)] [transform-style:preserve-3d]"
+        className={`absolute inset-0 [transform:translateY(-0.5rem)_rotateX(55deg)_rotateZ(${rotateZ})] [--explode:0] [--gap:calc(0.25rem+var(--explode)*${gapMultiplier})] [transform-style:preserve-3d]`}
       >
         {layers.map((l, i) => {
           const on = i === active;
+          // In RTL, reverse the Z stacking order
+          const zOffset = (mid - i) * zIndexMultiplier;
           return (
             <div
               key={l.id}
               data-active={on}
-              className={`absolute start-1/2 top-1/2 flex h-28 w-48 items-center justify-center rounded-xl border px-3 text-center text-sm font-medium transition-[border-color,background-color,color] duration-300 motion-reduce:transition-none sm:h-36 sm:w-60 ${
-                on ? 'border-accent bg-surface-2 text-text' : 'border-line bg-surface text-muted'
+              className={`absolute start-1/2 top-1/2 flex h-28 min-w-[12rem] max-w-[16rem] items-center justify-center rounded-xl border px-3 text-center text-sm font-medium transition-[border-color,background-color,color,z-index] duration-300 motion-reduce:transition-none sm:h-36 ${
+                on ? 'border-accent bg-surface-2 text-text z-10' : 'border-line bg-surface text-muted'
               }`}
               style={
                 {
-                  '--lift': on ? '0.8rem' : '0rem',
-                  transform: `translate(-50%, -50%) translateZ(calc(${mid - i} * var(--gap) + var(--lift)))`,
+                  '--lift': on ? activeLift : '0rem',
+                  transform: `translate(-50%, -50%) translateZ(calc(${zOffset} * var(--gap) + var(--lift)))`,
+                  zIndex: on ? 10 : undefined,
                 } as CSSProperties
               }
             >
-              {l.title}
+              <span dir={dir}>{l.title}</span>
             </div>
           );
         })}
@@ -69,7 +82,7 @@ function CardStack({ layers, active }: { layers: LayerView[]; active: number }) 
 }
 
 /** Sticky engineering-layers panel: ordered list, mini-map and (low tier) CSS 3D card stack. */
-export function LayersView({ layers }: { layers: LayerView[] }) {
+export function LayersView({ layers, dir }: { layers: LayerView[]; dir: 'ltr' | 'rtl' }) {
   const t = useTranslations('layers');
   const format = useFormatter();
   const active = useExperience((s) => activeLayer(s.chapterProgress.layers));
@@ -77,8 +90,11 @@ export function LayersView({ layers }: { layers: LayerView[] }) {
   const pad = (n: number) => format.number(n, { minimumIntegerDigits: 2, useGrouping: false });
   const total = Math.min(LAYER_COUNT, layers.length);
 
+  // Allow wider column for RTL (Persian text is wider with Vazirmatn)
+  const gridCols = dir === 'rtl' ? 'lg:grid-cols-[minmax(0,42rem)_1fr]' : 'lg:grid-cols-[minmax(0,32rem)_1fr]';
+
   return (
-    <div className="grid min-w-0 gap-6 lg:grid-cols-[minmax(0,32rem)_1fr]">
+    <div className={`grid min-w-0 gap-6 ${gridCols}`}>
       <div className="flex min-w-0 gap-4">
         <ol aria-label={t('listLabel')} className="flex min-w-0 flex-1 flex-col gap-1">
           {layers.map((l, i) => {
@@ -159,7 +175,7 @@ export function LayersView({ layers }: { layers: LayerView[] }) {
           </ul>
         </nav>
       </div>
-      {fallback ? <CardStack layers={layers} active={active} /> : null}
+      {fallback ? <CardStack layers={layers} active={active} dir={dir} /> : null}
     </div>
   );
 }

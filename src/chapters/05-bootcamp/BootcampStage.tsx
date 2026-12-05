@@ -6,17 +6,22 @@ import { seg, useScrub } from '../04-law-to-logic/scrub';
 import { DomStrips } from './DomStrips';
 import { FirstPlaceBadge } from './FirstPlaceBadge';
 import { travel } from './paths';
+import { bootcampSubProgress, bootcampAct } from './slots';
 
 interface Props {
-  heading: ReactNode;
+  heading?: ReactNode;
   bootcampHeading: string;
   body: string[];
   year: string;
-  badgeLabel: string;
+  badgeLabel?: string;
   institution: string;
   locale: 'en' | 'fa';
   /** Optional photo (server-rendered SmartImage). */
   photo?: ReactNode;
+  /** Index of this bootcamp in the list (0-based). */
+  index: number;
+  /** Total number of bootcamps. */
+  total: number;
 }
 
 /** Sticky stage for chapter 05: copy, converging photo, first-place badge, DOM strips fallback. */
@@ -29,11 +34,28 @@ export function BootcampStage({
   institution,
   locale,
   photo,
+  index,
+  total,
 }: Props) {
   const photoRef = useRef<HTMLDivElement>(null);
   const copyRef = useRef<HTMLDivElement>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
 
-  useScrub('bootcamp', (p, reduced) => {
+  useScrub('bootcamp', (chapterP, reduced) => {
+    // Map chapter progress (0..1) to this bootcamp's activation (0..1) and sub-progress (0..1)
+    const act = bootcampAct(chapterP, index, total);
+    const p = bootcampSubProgress(chapterP, index, total);
+
+    // Show/hide the entire sticky container based on activation
+    if (containerRef.current) {
+      if (act <= 0.01) {
+        containerRef.current.style.display = 'none';
+      } else {
+        containerRef.current.style.display = 'flex';
+        containerRef.current.style.opacity = String(act);
+      }
+    }
+
     if (copyRef.current) copyRef.current.style.opacity = String(seg(p, 0.05, 0.3));
     const el = photoRef.current;
     if (!el) return;
@@ -59,7 +81,11 @@ export function BootcampStage({
   });
 
   return (
-    <div className="sticky top-0 flex min-h-svh items-center overflow-hidden">
+    <div
+      ref={containerRef}
+      className="sticky top-0 flex min-h-svh items-center overflow-hidden"
+      style={{ display: 'none' }} // Hidden until activation > 0
+    >
       <DomStrips />
       <div className="relative mx-auto grid w-full max-w-6xl gap-12 px-6 py-24 md:grid-cols-2 md:items-center md:gap-16">
         <div ref={copyRef} className="flex flex-col gap-4">
@@ -75,7 +101,7 @@ export function BootcampStage({
           <p className="text-muted text-sm break-words">{year}</p>
         </div>
         <div className="relative flex flex-col items-center gap-8 pb-4">
-          <FirstPlaceBadge locale={locale} label={badgeLabel} institution={institution} />
+          {badgeLabel && <FirstPlaceBadge locale={locale} label={badgeLabel} institution={institution} />}
           {photo ? (
             <div
               ref={photoRef}

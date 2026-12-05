@@ -22,7 +22,7 @@ export const contactLocale = z.strictObject({
       network: todo(),
     }),
   }),
-  links: z.strictObject({ email: todo(), linkedin: todo(), github: todo() }),
+  links: z.strictObject({ email: todo(), linkedin: todo(), github: todo(), phone: todo() }),
 });
 
 export type ContactContent = z.infer<typeof contactLocale>;

@@ -1,12 +1,43 @@
-bamdad:
-  company: Danesh va Fanavari Bamdad
-  role: 'TODO: role title'
-  summary: 'TODO: one-sentence summary'
+rashin-teb:
+  company: Rashin Teb Salamat
+  role: 'Front-end Developer (Hybrid)'
+  summary: 'Built form-driven modules for a hospital digitalization platform covering administrative and clinical workflows, with React Hook Form, React Query, and custom medical field components.'
   achievements:
-    - 'TODO: responsibility or achievement'
+    - 'Developed form-centric modules with React Hook Form including specialized medical Single/Multi Select fields for clinical and administrative forms'
+    - 'Implemented server-state management with React Query (caching, synchronization, query invalidation) ensuring UI-server data consistency'
+    - 'Built Speech-to-Text capability for text fields using voice input, real-time audio recording, and live transcript display'
+    - 'Implemented electronic signature and physician stamp management with hospital-scoped data isolation'
+    - 'Refactored legacy codebase: analyzed inter-component data flow, identified dependencies, improved structure for readability and maintainability'
+    - 'Collaborated in hybrid team delivering a multi-hospital platform across the country'
+nami-gasht:
+  company: Nami Gasht Iranian
+  role: 'Front-end Developer'
+  summary: 'Architected and developed three independent Next.js App Router applications (user panel, admin panel, agent panel) for a flight and tour booking platform with Redux Toolkit and i18n support.'
+  achievements:
+    - 'Designed front-end architecture and built three independent apps (user, admin, agent panels) with Next.js App Router and TypeScript as lead front-end developer'
+    - 'Designed Redux Toolkit state management structure and organized project layers under CTO technical oversight'
+    - 'Developed multi-step search, booking, and purchase flows for flights and tours with request-state management and API response synchronization'
+    - 'Implemented full i18n infrastructure for Persian, English, and Arabic with RTL/LTR support and locale-aware rendering'
+    - 'Built passenger information and document management module for booking and purchase workflows'
+    - 'Converted Figma designs to pixel-perfect UIs and developed reusable component library for cross-app consistency'
+    - 'Identified technical risks early and contributed to execution decisions for product development and maintenance'
 golrang:
   company: Golpakhsh Aval / Golrang Industrial Group
-  role: 'TODO: role title'
-  summary: 'TODO: one-sentence summary'
+  role: 'Front-end Developer'
+  summary: 'Contributed to two concurrent products — Simorgh Kalab (customer loyalty platform with gamification) and Pakhsh-Mart (B2C/B2B ordering platform integrated with Golrang warehouses) — using a shared Design System.'
   achievements:
-    - 'TODO: responsibility or achievement'
+    - 'Developed features for Simorgh Kalab (store ranking, weekly challenges, rewards system) and Pakhsh-Mart (real-time inventory, product filtering, order history)'
+    - 'Implemented Atomic Design-based Design System and shared component library with Storybook for UI consistency and reusability'
+    - 'Fixed mobile browser Back-button bug in payment flow after returning from bank gateway or order confirmation'
+    - 'Optimized bundle size via dependency management and library weight control while maintaining ESLint and code-style standards'
+    - 'Participated in code reviews, Agile/Scrum ceremonies, daily standups, and Jira task scheduling'
+    - 'Performed manual UI and functional testing pre-delivery in absence of dedicated QA team'
+bamdad:
+  company: Danesh va Fanavari Bamdad
+  role: 'Front-end Developer'
+  summary: 'Sole front-end developer building an organizational web application for the national employment agency, integrating UI with back-end APIs and mentoring junior developers in a mini-bootcamp.'
+  achievements:
+    - 'Built organizational web app UI with React as sole front-end developer, collaborating directly with two back-end engineers'
+    - 'Implemented UI sections and integrated them with back-end services via APIs'
+    - 'Coordinated with back-end team for data transfer and display in the user interface'
+    - 'Taught HTML, CSS, and JavaScript in a youth programming mini-bootcamp'

@@ -1,10 +1,24 @@
 # yaml-language-server: $schema=../.schema/locale-engineering.json
-intro: 'TODO: short intro to the seven engineering layers'
+intro: 'These are the layers I think about when building frontends. Not a checklist — just what matters when code meets reality.'
 layers:
-  ui: { title: UI, description: 'TODO: description' }
-  state: { title: State, description: 'TODO: description' }
-  data: { title: Data, description: 'TODO: description' }
-  api: { title: API, description: 'TODO: description' }
-  architecture: { title: Architecture, description: 'TODO: description' }
-  performance: { title: Performance, description: 'TODO: description' }
-  accessibility: { title: Accessibility, description: 'TODO: description' }
+  ui:
+    title: UI
+    description: "Components that work right — semantic HTML, scalable CSS, React patterns that don't leak into next sprint."
+  state:
+    title: State
+    description: 'Local state stays local, server state via React Query, no stale renders or race conditions.'
+  data:
+    title: Data
+    description: 'Data flows on Suspense with optimistic updates so UI stays honest — type-safe from API to component.'
+  api:
+    title: API
+    description: 'OpenAPI contracts, generated types, versioning as team conversation — protocol matters less than discipline.'
+  architecture:
+    title: Architecture
+    description: "Feature-based folders, domain logic out of components, clear boundaries so new pages don't require rewrites."
+  performance:
+    title: Performance
+    description: 'Measure first — bundle analysis, Core Web Vitals — ship only what actually moves the needle.'
+  accessibility:
+    title: Accessibility
+    description: "Semantic, keyboard-navigable, screen-reader tested — ARIA only when HTML isn't enough, not a checklist."

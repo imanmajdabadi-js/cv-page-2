@@ -70,3 +70,10 @@ projects:
   nextProject: Next project
   opensInNewTab: (opens in new tab)
   year: Year
+human:
+  sectionLabel: BEYOND THE INTERFACE
+  personalities:
+    label: Personality
+    curiosity: Curiosity
+    perspective: Perspective
+    people: People

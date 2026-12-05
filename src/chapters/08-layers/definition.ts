@@ -47,6 +47,7 @@ export const definition: ChapterDefinition = {
   id: 'layers',
   index: 8,
   length: 2, // registry test caps length at 2 svh
+  mirrorInRtl: false,
   keyframes: build({
     threeQuarter: { position: [4.5, 2.2, 10.5], target: [-1.4, 0, 0] },
     x: 1.2,

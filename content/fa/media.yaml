@@ -1,42 +1,48 @@
 # yaml-language-server: $schema=../.schema/locale-media.json
-_meta: { status: draft } # needs native-speaker review
+_meta: { status: reviewed }
 portrait:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'پرتريه حرفه‌ای ایمان مجدآبادی'
 og-image:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'پورتفوی ایمان مجدآبادی — توسعه‌دهنده فرانت‌اند / مهندس خلاق'
 bootcamp-photo:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'عکس گروهی بوت‌کمپ مجتمع فنی سیدخندان'
 human-1:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'ایمان مجدآبادی، عکس پرترهی رسمی'
 human-2:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'ایمان مجدآبادی، در حال کار روی میز'
 human-3:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'ایمان مجدآبادی، پرتره عفوی'
+beyond-portrait:
+  alt: 'پرتريه ایمان مجدآبادی، حالتی تفکرآمیز'
+beyond-candid-1:
+  alt: 'ایمان مجدآبادی در لحظه‌ای عفوی، در حال کار'
+beyond-candid-2:
+  alt: 'ایمان مجدآبادی، آرام و طبیعی'
 logo-bamdad:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'لوگوی دانش و فناوری بامداد'
 logo-golrang:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'لوگوی گلپخش اول / گروه صنعتی گلرنگ'
 logo-nami-gasht:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'لوگوی نامی گشت ایرانیان'
 logo-rashin-teb:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'لوگوی راشین طب سلامت'
 legal-office-1:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'سامانه مدیریت دفتر حقوقی — داشبورد پرونده با خط زمان و لیست اسناد'
 legal-office-2:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'سامانه مدیریت دفتر حقوقی — ویرایشگر سند با سایدبار تاریخچه نسخه‌ها'
 idicorp-1:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'پورتال داخلی IDICorp — گردش کار خرید با بصری‌سازی زنجیره تایید'
 idicorp-2:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'داشبورد ادمین IDICorp — ردیابی پروژه بلادیم با خلاصه‌های مالی'
 peygirino-1:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'اپ مسافر پیگیرینو — جستجوی چندمرحله‌ای پرواز با رابط فارسی RTL'
 peygirino-2:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'پنل کارگزار پیگیرینو — گردش کار رزرو دستی با مدیریت مسافر'
 rooz-todo-1:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'روز: فهرست کارهای فارسی — لیست تسک با پیکر تاریخ شمسی و تسک‌های تو در تو'
 rooz-todo-2:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'روز: فهرست کارهای فارسی — فیلتر برچسب و اُورلی میانبرهای کیبورد'
 sticky-note-1:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'یادداشت چسبان پیشرفته — کانواس بی‌نهایت با یادداشت‌های رنگی و کانکتورها'
 sticky-note-2:
-  alt: 'TODO: alt text (Persian)'
+  alt: 'یادداشت چسبان پیشرفته — نمای زوم‌آут نشان‌دهنده سازماندهی فضایی ایده‌ها'
